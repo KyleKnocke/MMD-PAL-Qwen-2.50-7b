@@ -1,0 +1,1 @@
+{"direction": "mmd2pal", "input": "```mermaid\nstateDiagram-v2\n    [*] --> Red\n    Red --> Green : timer\n    Green --> Yellow : timer\n    Yellow --> Red : timer\n```", "output": "traffic_light ≜ fix(λstate → (state=Red) ? next(Green) : (state=Green) ? next(Yellow) : next(Red))"}
